@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Search Appliance</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <h1>Search Appliance</h1>
+
+  <form action="/search" method="POST">
+    <input type="text" name="serial_number" placeholder="Serial Number" required>
+    <button type="submit">Search</button>
+  </form>
+
+  <br>
+  <a href="/">Back Home</a>
+
+  <% if (typeof appliance !== "undefined") { %>
+    <div class="details">
+      <h2>Appliance Details</h2>
+
+      <p>First Name: <%= appliance.first_name %></p>
+      <p>Last Name: <%= appliance.last_name %></p>
+      <p>Address: <%= appliance.address %></p>
+      <p>Mobile: <%= appliance.mobile %></p>
+      <p>Email: <%= appliance.email %></p>
+      <p>Eircode: <%= appliance.eircode %></p>
+
+      <hr>
+
+      <p>Appliance Type: <%= appliance.appliance_type %></p>
+      <p>Brand: <%= appliance.brand %></p>
+      <p>Model Number: <%= appliance.model_number %></p>
+      <p>Serial Number: <%= appliance.serial_number %></p>
+      <p>Purchase Date: <%= new Date(appliance.purchase_date).toLocaleDateString("en-IE") %> (Irish local time)</p>
+      <p>Warranty Expiration: <%= new Date(appliance.warranty_expiration_date).toLocaleDateString("en-IE") %> (Irish local time)</p>
+      <p>Cost: €<%= appliance.cost %></p>
+    </div>
+  <% } %>
+
+  <footer>
+    Berkay Yalmaz / 3128681
+  </footer>
+</body>
+</html>

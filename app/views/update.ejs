@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Update Appliance</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <h1>Update Appliance</h1>
+
+  <form action="/update" method="POST">
+    <input type="text" name="serial_number" placeholder="Enter Serial Number" required>
+    <button type="submit">Find</button>
+  </form>
+
+  <br>
+  <a href="/">Back Home</a>
+
+  <% if (typeof appliance !== "undefined") { %>
+    <h2>Edit Appliance</h2>
+
+    <form action="/update-save" method="POST">
+      <input type="hidden" name="user_id" value="<%= appliance.user_id %>">
+
+      <input type="text" name="first_name" value="<%= appliance.first_name %>" required><br><br>
+      <input type="text" name="last_name" value="<%= appliance.last_name %>" required><br><br>
+      <input type="text" name="address" value="<%= appliance.address %>" required><br><br>
+      <input type="text" name="mobile" value="<%= appliance.mobile %>" required><br><br>
+      <input type="email" name="email" value="<%= appliance.email %>" required><br><br>
+      <input type="text" name="eircode" value="<%= appliance.eircode %>" required><br><br>
+
+      <input type="text" name="appliance_type" value="<%= appliance.appliance_type %>" required><br><br>
+      <input type="text" name="brand" value="<%= appliance.brand %>" required><br><br>
+      <input type="text" name="model_number" value="<%= appliance.model_number %>" required><br><br>
+
+      <label>Serial Number</label>
+      <input type="text" name="serial_number" value="<%= appliance.serial_number %>" readonly><br><br>
+
+      <label>Date Purchased</label>
+      <input type="date" name="purchase_date" value="<%= appliance.purchase_date.toISOString().split('T')[0] %>" required><br><br>
+
+      <label>Warranty End Date</label>
+      <input type="date" name="warranty_expiration_date" value="<%= appliance.warranty_expiration_date.toISOString().split('T')[0] %>" required><br><br>
+
+      <input type="number" name="cost" value="<%= appliance.cost %>" required><br><br>
+
+      <div class="button-center">
+        <button type="submit">Save Changes</button>
+      </div>
+    </form>
+  <% } %>
+
+  <footer>
+    Berkay Yalmaz / 3128681
+  </footer>
+</body>
+</html>

@@ -1,0 +1,261 @@
+/* Main page style */
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  background-color: #f1f7f6;
+  color: #1f2933;
+}
+
+/* Main heading */
+h1 {
+  background-color: #176b68;
+  color: white;
+  margin: 0 0 35px 0;
+  padding: 32px;
+  font-size: 34px;
+  border-bottom: 5px solid #64ccc5;
+}
+
+h2 {
+  color: #176b68;
+  margin-top: 20px;
+}
+
+/* Form style */
+form {
+  display: inline-block;
+  text-align: left;
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #c8d7d5;
+  box-shadow: 0 6px 16px rgba(23, 107, 104, 0.16);
+}
+
+/* Input boxes */
+input {
+  width: 280px;
+  padding: 12px;
+  margin: 7px 0;
+  font-size: 16px;
+  border: 1px solid #9db8b5;
+  border-radius: 7px;
+  background-color: #fbfefe;
+}
+
+input:focus {
+  outline: none;
+  border-color: #176b68;
+  box-shadow: 0 0 5px rgba(23, 107, 104, 0.35);
+}
+
+label {
+  font-weight: bold;
+  display: block;
+  margin-top: 8px;
+  color: #176b68;
+}
+
+/* Button style */
+button {
+  padding: 12px 26px;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: #176b68;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #0f4f4c;
+}
+
+/* Link style */
+a {
+  display: block;
+  width: 240px;
+  margin: 15px auto;
+  padding: 13px;
+  font-size: 22px;
+  background-color: white;
+  color: #176b68;
+  text-decoration: none;
+  border-radius: 9px;
+  border: 1px solid #c8d7d5;
+  box-shadow: 0 4px 10px rgba(23, 107, 104, 0.12);
+}
+
+a:hover {
+  background-color: #176b68;
+  color: white;
+}
+
+/* Details box used on search page */
+.details {
+  display: inline-block;
+  text-align: left;
+  margin-top: 20px;
+  background-color: white;
+  padding: 28px 38px;
+  border-radius: 12px;
+  border: 1px solid #c8d7d5;
+  box-shadow: 0 6px 16px rgba(23, 107, 104, 0.16);
+}
+
+.details p {
+  font-size: 16px;
+  margin: 9px 0;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #c8d7d5;
+  margin: 20px 0;
+}
+
+/* Home page dashboard */
+.home-container {
+  width: 90%;
+  margin: 45px auto;
+  background-color: white;
+  padding: 38px;
+  border-radius: 14px;
+  border: 1px solid #c8d7d5;
+  box-shadow: 0 7px 18px rgba(23, 107, 104, 0.16);
+}
+
+.home-text {
+  font-size: 18px;
+  color: #52616f;
+  line-height: 1.5;
+  margin-bottom: 32px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.menu-card {
+  width: auto;
+  min-height: 150px;
+  margin: 0;
+  padding: 24px;
+  text-align: left;
+  background-color: #ffffff;
+  border-top: 5px solid #64ccc5;
+}
+
+.menu-card strong {
+  display: block;
+  font-size: 22px;
+  margin-bottom: 12px;
+  color: #176b68;
+}
+
+.menu-card span {
+  display: block;
+  font-size: 15px;
+  color: #52616f;
+  line-height: 1.5;
+}
+
+.menu-card:hover {
+  background-color: #176b68;
+  border-top: 5px solid #ffd166;
+}
+
+.menu-card:hover strong,
+.menu-card:hover span {
+  color: white;
+}
+
+/* Centers form buttons */
+.button-center {
+  text-align: center;
+}
+
+/* Footer */
+footer {
+  margin-top: 45px;
+  padding: 18px;
+  color: #52616f;
+  font-size: 14px;
+}
+
+/* Home page official style */
+.hero-section {
+  background-color: #12316f;
+  padding: 45px 0 95px 0;
+}
+
+.hero-section h1 {
+  background-color: transparent;
+  border-bottom: none;
+  color: white;
+  margin: 0;
+  padding: 0;
+  font-size: 44px;
+}
+
+.info-card {
+  width: 70%;
+  margin: 35px auto 35px auto;
+  background-color: white;
+  padding: 32px 45px;
+  border-radius: 8px;
+  text-align: left;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+}
+
+.info-card p {
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.large-card {
+  margin-top: 45px;
+}
+
+.large-card h2 {
+  font-size: 28px;
+  color: #12316f;
+}
+
+.large-card .menu-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.large-card .menu-card {
+  width: auto;
+  min-height: 165px;
+  margin: 0;
+  padding: 22px;
+  text-align: left;
+  border-top: 5px solid #64ccc5;
+}
+
+.large-card .menu-card strong {
+  color: #12316f;
+}
+
+.large-card .menu-card:hover {
+  background-color: #12316f;
+}
+
+.large-card .menu-card:hover strong,
+.large-card .menu-card:hover span {
+  color: white;
+}
+
+/* Delete confirmation title */
+.delete-title {
+  color: #d62828;
+}

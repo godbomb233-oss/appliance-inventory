@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Add Appliance</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <h1>Add Appliance</h1>
+
+  <form action="/add" method="POST">
+    <input type="text" name="first_name" placeholder="First Name" required><br><br>
+    <input type="text" name="last_name" placeholder="Last Name" required><br><br>
+    <input type="text" name="address" placeholder="Address" required><br><br>
+    <input type="text" name="mobile" placeholder="Mobile" required><br><br>
+    <input type="email" name="email" placeholder="Email" required><br><br>
+    <input type="text" name="eircode" placeholder="Eircode" required><br><br>
+
+    <input type="text" name="appliance_type" placeholder="Appliance Type" required><br><br>
+    <input type="text" name="brand" placeholder="Brand" required><br><br>
+    <input type="text" name="model_number" placeholder="Model Number" required><br><br>
+    <input type="text" name="serial_number" placeholder="Serial Number" required><br><br>
+
+    <label>Date Purchased</label>
+    <input type="date" name="purchase_date" required><br><br>
+
+    <label>Warranty End Date</label>
+    <input type="date" name="warranty_expiration_date" required><br><br>
+
+    <input type="number" name="cost" placeholder="Cost" required><br><br>
+
+    <div class="button-center">
+      <button type="submit">Add</button>
+    </div>
+  </form>
+
+  <footer>
+    Berkay Yalmaz / 3128681
+  </footer>
+</body>
+</html>

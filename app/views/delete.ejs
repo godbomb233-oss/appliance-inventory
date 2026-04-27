@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Delete Appliance</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <h1>Delete Appliance</h1>
+
+  <form action="/delete" method="POST">
+    <input type="text" name="serial_number" placeholder="Enter Serial Number" required>
+    <button type="submit">Find</button>
+  </form>
+
+  <br>
+  <a href="/">Back Home</a>
+
+  <% if (typeof appliance !== "undefined") { %>
+    <div class="details">
+      <h2 class="delete-title">Confirm Delete</h2>
+
+      <p>Appliance Type: <%= appliance.appliance_type %></p>
+      <p>Brand: <%= appliance.brand %></p>
+      <p>Model Number: <%= appliance.model_number %></p>
+      <p>Serial Number: <%= appliance.serial_number %></p>
+      <p>Owner: <%= appliance.first_name %> <%= appliance.last_name %></p>
+
+      <form action="/delete-confirm" method="POST">
+        <input type="hidden" name="serial_number" value="<%= appliance.serial_number %>">
+
+        <div class="button-center">
+          <button type="submit">Delete Appliance</button>
+        </div>
+      </form>
+    </div>
+  <% } %>
+
+  <footer>
+    Berkay Yalmaz / 3128681
+  </footer>
+</body>
+</html>
