@@ -187,75 +187,40 @@ footer {
   font-size: 14px;
 }
 
-/* Home page official style */
-.hero-section {
-  background-color: #12316f;
-  padding: 45px 0 95px 0;
-}
-
-.hero-section h1 {
-  background-color: transparent;
-  border-bottom: none;
-  color: white;
-  margin: 0;
-  padding: 0;
-  font-size: 44px;
-}
-
-.info-card {
-  width: 70%;
-  margin: 35px auto 35px auto;
-  background-color: white;
-  padding: 32px 45px;
-  border-radius: 8px;
-  text-align: left;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
-}
-
-.info-card p {
-  font-size: 18px;
-  line-height: 1.5;
-}
-
-.large-card {
-  margin-top: 45px;
-}
-
-.large-card h2 {
-  font-size: 28px;
-  color: #12316f;
-}
-
-.large-card .menu-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 18px;
-  margin-top: 25px;
-}
-
-.large-card .menu-card {
-  width: auto;
-  min-height: 165px;
-  margin: 0;
-  padding: 22px;
-  text-align: left;
-  border-top: 5px solid #64ccc5;
-}
-
-.large-card .menu-card strong {
-  color: #12316f;
-}
-
-.large-card .menu-card:hover {
-  background-color: #12316f;
-}
-
-.large-card .menu-card:hover strong,
-.large-card .menu-card:hover span {
-  color: white;
-}
-
 /* Delete confirmation title */
 .delete-title {
   color: #d62828;
+}
+
+/* Message page */
+.message-body {
+  background-color: #eef3f7;
+  padding-top: 200px;
+}
+
+.message-box {
+  display: inline-block;
+  text-align: center;
+}
+
+.message-box h1 {
+  background-color: white;
+  color: #1f2933;
+  display: inline-block;
+  padding: 30px 45px;
+  border-radius: 10px;
+  border: 1px solid #d0d7de;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  margin-bottom: 10px;
+}
+
+.message-box a {
+  background-color: #2f6fed;
+  color: white;
+  width: 200px;
+  font-size: 20px;
+}
+
+.message-box a:hover {
+  background-color: #255bc4;
 }

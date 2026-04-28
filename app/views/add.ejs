@@ -11,14 +11,14 @@
     <input type="text" name="first_name" placeholder="First Name" required><br><br>
     <input type="text" name="last_name" placeholder="Last Name" required><br><br>
     <input type="text" name="address" placeholder="Address" required><br><br>
-    <input type="text" name="mobile" placeholder="Mobile" required><br><br>
+    <input type="text" name="mobile" placeholder="Mobile" pattern="[0-9]{7,15}" title="Enter numbers only" required><br><br>
     <input type="email" name="email" placeholder="Email" required><br><br>
-    <input type="text" name="eircode" placeholder="Eircode" required><br><br>
+    <input type="text" name="eircode" placeholder="Eircode" pattern="[A-Za-z0-9 ]{3,10}" title="Enter a valid eircode" required><br><br>
 
     <input type="text" name="appliance_type" placeholder="Appliance Type" required><br><br>
     <input type="text" name="brand" placeholder="Brand" required><br><br>
     <input type="text" name="model_number" placeholder="Model Number" required><br><br>
-    <input type="text" name="serial_number" placeholder="Serial Number" required><br><br>
+    <input type="text" name="serial_number" placeholder="Serial Number" pattern="[A-Za-z0-9]{2,50}" title="Enter letters and numbers only" required><br><br>
 
     <label>Date Purchased</label>
     <input type="date" name="purchase_date" required><br><br>
@@ -26,7 +26,7 @@
     <label>Warranty End Date</label>
     <input type="date" name="warranty_expiration_date" required><br><br>
 
-    <input type="number" name="cost" placeholder="Cost" required><br><br>
+    <input type="number" name="cost" placeholder="Cost" min="1" required><br><br>
 
     <div class="button-center">
       <button type="submit">Add</button>

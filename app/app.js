@@ -6,60 +6,9 @@ console.log("DB file loaded");
 
 const app = express();
 
-// Shows success or error messages on a simple page
+// Shows success or error messages on the message page
 function showMessage(res, message) {
-  res.send(`
-    <html>
-    <head>
-      <style>
-        body {
-          text-align: center;
-          margin: 0;
-          padding-top: 220px;
-          font-family: Arial;
-          background-color: #eef3f7;
-          color: #1f2933;
-        }
-
-        h1 {
-          background-color: white;
-          display: inline-block;
-          padding: 30px 45px;
-          border-radius: 10px;
-          border: 1px solid #d0d7de;
-          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
-        }
-
-        a {
-          display: block;
-          width: 200px;
-          margin: 25px auto;
-          padding: 12px;
-          font-size: 20px;
-          color: white;
-          background-color: #2f6fed;
-          text-decoration: none;
-          border-radius: 6px;
-        }
-
-        a:hover {
-          background-color: #255bc4;
-        }
-
-        footer {
-          margin-top: 60px;
-          color: #52616f;
-          font-size: 14px;
-        }
-      </style>
-    </head>
-    <body>
-      <h1>${message}</h1>
-      <a href="/">Back Home</a>
-      <footer>Berkay Yalmaz / 3128681</footer>
-    </body>
-    </html>
-  `);
+  res.render("message", { message: message });
 }
 
 app.set("view engine", "ejs");
