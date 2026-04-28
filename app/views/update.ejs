@@ -24,9 +24,9 @@
       <input type="text" name="first_name" value="<%= appliance.first_name %>" required><br><br>
       <input type="text" name="last_name" value="<%= appliance.last_name %>" required><br><br>
       <input type="text" name="address" value="<%= appliance.address %>" required><br><br>
-      <input type="text" name="mobile" value="<%= appliance.mobile %>" pattern="[0-9]{7,15}" title="Enter numbers only" required><br><br>
+      <input type="text" name="mobile" value="<%= appliance.mobile %>" pattern="[0-9]{10,12}" title="Enter 10 to 12 numbers" required><br><br>
       <input type="email" name="email" value="<%= appliance.email %>" required><br><br>
-      <input type="text" name="eircode" value="<%= appliance.eircode %>" pattern="[A-Za-z0-9 ]{3,10}" title="Enter a valid eircode" required><br><br>
+      <input type="text" name="eircode" value="<%= appliance.eircode %>" pattern="[A-Za-z0-9 ]{1,10}" title="Enter a valid eircode" required><br><br>
 
       <input type="text" name="appliance_type" value="<%= appliance.appliance_type %>" required><br><br>
       <input type="text" name="brand" value="<%= appliance.brand %>" required><br><br>

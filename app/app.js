@@ -6,7 +6,7 @@ console.log("DB file loaded");
 
 const app = express();
 
-// Shows success or error messages on the message page
+// Shows a message page
 function showMessage(res, message) {
   res.render("message", { message: message });
 }
@@ -23,7 +23,7 @@ app.get("/add", (req, res) => {
   res.render("add");
 });
 
-// Adds a user first, then links the appliance to that user
+// Adds the user and appliance
 app.post("/add", (req, res) => {
   const {
     first_name,
@@ -73,7 +73,7 @@ app.get("/search", (req, res) => {
   res.render("search");
 });
 
-// Joins both tables so customer and appliance details are shown together
+// Searches appliance details
 app.post("/search", (req, res) => {
   const serial_number = req.body.serial_number;
 
@@ -134,7 +134,7 @@ app.post("/update", (req, res) => {
   });
 });
 
-// Updates both user and appliance tables
+// Updates the saved details
 app.post("/update-save", (req, res) => {
   const {
     user_id,

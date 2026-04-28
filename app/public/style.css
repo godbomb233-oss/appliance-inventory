@@ -1,4 +1,4 @@
-/* Main page style */
+/* main page */
 body {
   font-family: Arial, sans-serif;
   text-align: center;
@@ -7,7 +7,6 @@ body {
   color: #1f2933;
 }
 
-/* Main heading */
 h1 {
   background-color: #176b68;
   color: white;
@@ -22,18 +21,22 @@ h2 {
   margin-top: 20px;
 }
 
-/* Form style */
-form {
-  display: inline-block;
-  text-align: left;
+/* forms */
+form,
+.details,
+.home-container {
   background-color: white;
-  padding: 30px;
-  border-radius: 12px;
   border: 1px solid #c8d7d5;
   box-shadow: 0 6px 16px rgba(23, 107, 104, 0.16);
 }
 
-/* Input boxes */
+form {
+  display: inline-block;
+  text-align: left;
+  padding: 30px;
+  border-radius: 12px;
+}
+
 input {
   width: 280px;
   padding: 12px;
@@ -57,7 +60,6 @@ label {
   color: #176b68;
 }
 
-/* Button style */
 button {
   padding: 12px 26px;
   font-size: 16px;
@@ -73,7 +75,6 @@ button:hover {
   background-color: #0f4f4c;
 }
 
-/* Link style */
 a {
   display: block;
   width: 240px;
@@ -93,16 +94,12 @@ a:hover {
   color: white;
 }
 
-/* Details box used on search page */
 .details {
   display: inline-block;
   text-align: left;
   margin-top: 20px;
-  background-color: white;
   padding: 28px 38px;
   border-radius: 12px;
-  border: 1px solid #c8d7d5;
-  box-shadow: 0 6px 16px rgba(23, 107, 104, 0.16);
 }
 
 .details p {
@@ -116,15 +113,12 @@ hr {
   margin: 20px 0;
 }
 
-/* Home page dashboard */
+/* home page */
 .home-container {
   width: 90%;
   margin: 45px auto;
-  background-color: white;
   padding: 38px;
   border-radius: 14px;
-  border: 1px solid #c8d7d5;
-  box-shadow: 0 7px 18px rgba(23, 107, 104, 0.16);
 }
 
 .home-text {
@@ -146,7 +140,7 @@ hr {
   margin: 0;
   padding: 24px;
   text-align: left;
-  background-color: #ffffff;
+  background-color: white;
   border-top: 5px solid #64ccc5;
 }
 
@@ -166,7 +160,7 @@ hr {
 
 .menu-card:hover {
   background-color: #176b68;
-  border-top: 5px solid #ffd166;
+  border-top: 5px solid #4dabf7;
 }
 
 .menu-card:hover strong,
@@ -174,12 +168,10 @@ hr {
   color: white;
 }
 
-/* Centers form buttons */
 .button-center {
   text-align: center;
 }
 
-/* Footer */
 footer {
   margin-top: 45px;
   padding: 18px;
@@ -187,12 +179,11 @@ footer {
   font-size: 14px;
 }
 
-/* Delete confirmation title */
 .delete-title {
   color: #d62828;
 }
 
-/* Message page */
+/* message page */
 .message-body {
   background-color: #eef3f7;
   padding-top: 200px;
